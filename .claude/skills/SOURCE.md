@@ -1,0 +1,1 @@
+Skills in this folder are copied from https://github.com/gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, commit 93d39af). Engine-neutral ones only; the repo uses Axmol, which has no skill there.
